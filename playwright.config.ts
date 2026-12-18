@@ -8,6 +8,8 @@ export default defineConfig({
   use: {
     actionTimeout: 10000,          // v2 дээр 30 сек биш 10 сек-д TimeoutError өгнө
     trace: 'retain-on-failure',
+    // CDN хаалттай үед системийн Chromium ашиглах сонголт.
+    launchOptions: process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {},
   },
   projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
 });

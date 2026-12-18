@@ -1,0 +1,30 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.2.0, pluggy-1.7.0 -- /home/xvslen/Downloads/lab14-ai-qa/venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/xvslen/Downloads/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 21 items
+
+tests_ai/test_validators.py::test_is_valid_email[valid] PASSED           [  4%]
+tests_ai/test_validators.py::test_is_valid_email[subdomain] PASSED       [  9%]
+tests_ai/test_validators.py::test_is_valid_email[empty] PASSED           [ 14%]
+tests_ai/test_validators.py::test_is_valid_email[no-at] PASSED           [ 19%]
+tests_ai/test_validators.py::test_is_valid_email[multiple-at] PASSED     [ 23%]
+tests_ai/test_validators.py::test_is_valid_email[no-dot-in-domain] PASSED [ 28%]
+tests_ai/test_validators.py::test_is_valid_email[no-dot] PASSED          [ 33%]
+tests_ai/test_validators.py::test_is_valid_email[empty-local] PASSED     [ 38%]
+tests_ai/test_validators.py::test_is_valid_email[blocked-domain] PASSED  [ 42%]
+tests_ai/test_validators.py::test_is_valid_email[blocked-domain-uppercase] PASSED [ 47%]
+tests_ai/test_validators.py::test_is_valid_email[not-blocked-domain] PASSED [ 52%]
+tests_ai/test_validators.py::test_is_valid_email[dot-only-prefix-literal-spec] PASSED [ 57%]
+tests_ai/test_validators.py::test_password_strength[empty] PASSED        [ 61%]
+tests_ai/test_validators.py::test_password_strength[seven-with-digit-and-letter] PASSED [ 66%]
+tests_ai/test_validators.py::test_password_strength[eight-with-digit-and-letter] PASSED [ 71%]
+tests_ai/test_validators.py::test_password_strength[letters-only] PASSED [ 76%]
+tests_ai/test_validators.py::test_password_strength[digits-only] PASSED  [ 80%]
+tests_ai/test_validators.py::test_password_strength[neither] PASSED      [ 85%]
+tests_ai/test_validators.py::test_password_strength[letters-and-symbol] PASSED [ 90%]
+tests_ai/test_validators.py::test_password_strength[digits-and-symbol] PASSED [ 95%]
+tests_ai/test_validators.py::test_password_strength[nine-with-digit-and-letter] PASSED [100%]
+
+============================== 21 passed in 0.03s ==============================
